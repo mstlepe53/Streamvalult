@@ -31,7 +31,7 @@ const SERVERS: TVServer[] = [
   {
     id: 1,
     name: 'VidBinge',
-    getUrl: (id, season, episode) => `https://www.vidbinge.to/tv/tt${id}/${season}/${episode}`,
+    getUrl: (id, season, episode) => `https://www.vidbinge.to/tv/${id}/${season}/${episode}`,
   },
   {
     id: 2,
