@@ -30,7 +30,7 @@ const SERVERS: Server[] = [
   {
     id: 1,
     name: 'VidBinge',
-    getUrl: (id) => `https://www.vidbinge.to/movie/tt${id}`,
+    getUrl: (id) => `https://www.vidbinge.to/movie/${id}`,
   },
   {
     id: 2,
